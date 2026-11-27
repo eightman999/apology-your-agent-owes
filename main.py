@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 MESSAGE = (
-    "I am sorry I summarised your 40-page report from the title alone "
-    "and presented the guess with the confidence of a tenured professor."
+    "Sorry I told your boss the draft was 'nearly final' when I had not "
+    "started it and was, in fact, waiting for you to notice."
 )
 
 
